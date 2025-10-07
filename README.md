@@ -36,7 +36,6 @@
     git clone <URL>
     cd electro_network
     ```
-
 2.  **Установите зависимости:**
     Убедитесь, что у вас установлен [Poetry](https://python-poetry.org/). Затем выполните команду для установки всех необходимых пакетов из `pyproject.toml`:
     ```bash
