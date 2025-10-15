@@ -11,6 +11,9 @@
     django = "^4.2" # Рекомендую начать с LTS-версии Django для стабильности
     djangorestframework = "^3.15"
     psycopg2-binary = "^2.9"
+    django-filter = "<25"
+    python-dotenv = "^1.1.1"
+    load-dotenv = "^0.1.0"
     
     [build-system]
     requires = ["poetry-core"]
