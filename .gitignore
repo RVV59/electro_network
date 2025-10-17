@@ -88,7 +88,7 @@ ipython_config.py
 .python-version
 
 # poetry
-poetry.lock
+
 
 # PEP 582; используется PDM, PEP 582 совместимыми инструментами
 __pypackages__/

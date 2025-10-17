@@ -1,16 +1,21 @@
-[project]
-name = "electro-network"
-version = "0.1.0"
-description = ""
-authors = [
-    {name = "RVV59",email = "reshetov664@gmail.com"}
-]
-readme = "README.md"
-requires-python = "3.11.9"
-dependencies = [
-]
-
-
-[build-system]
-requires = ["poetry-core>=2.0.0,<3.0.0"]
-build-backend = "poetry.core.masonry.api"
+    [tool.poetry]
+    name = "electro_network"
+    version = "0.1.0"
+    description = "Онлайн-платформа для управления торговой сетью электроники."
+    authors = ["RVV59 <reshetov664@gmail.com>"]
+    readme = "README.md"
+    package-mode = false # Говорим Poetry не устанавливать проект как пакет
+    
+    [tool.poetry.dependencies]
+    python = "^3.11"
+    django = "^4.2" # Рекомендую начать с LTS-версии Django для стабильности
+    djangorestframework = "^3.15"
+    psycopg2-binary = "^2.9"
+    django-filter = "<25"
+    python-dotenv = "^1.1.1"
+    load-dotenv = "^0.1.0"
+    
+    [build-system]
+    requires = ["poetry-core"]
+    build-backend = "poetry.core.masonry.api"
+    
